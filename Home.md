@@ -1,5 +1,6 @@
 ## 升级日志
-### 2018-05-30
- [3.1.0版本发布说明](https://github.com/panlihai/fcserver/wiki/v3.1.0-upgrade)
+### 2018-05-30 [3.1.0版本发布说明](https://github.com/panlihai/fcserver/wiki/v3.1.0-upgrade)
+
+新增对日期的支持，修复新增返回信息，修复修改接口的传参
 ### 2018-05-15
  [3.0.1版本发布说明](https://github.com/panlihai/fcserver/wiki/v3.0.1-upgrade)
