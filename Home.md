@@ -1,7 +1,7 @@
 ## 升级日志
 ### 2018-06-15 [3.2.0版本发布说明](https://github.com/panlihai/fcserver/wiki/v3.2.0-upgrade)
 
-新增对日期的支持，修复新增返回信息，修复修改接口的传参
+修复后端C_USER表名异常，涉及密码重置；增加默认按钮的图标及授权许可
 ### 2018-05-30 [3.1.0版本发布说明](https://github.com/panlihai/fcserver/wiki/v3.1.0-upgrade)
 
 新增对日期的支持，修复新增返回信息，修复修改接口的传参
