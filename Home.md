@@ -1,6 +1,11 @@
 ## 升级日志
 ### 2018-06-20 3.2.1版本发布说明
 增加对导出条件的支持，提供WHERE条件导出，WHERE条件可以是AND开头也可以没有AND
+同时请执行4个sql后重启后端服务
+update sys_appbuttons s set s.actcode='exportexcel' where s.actcode='export';
+update sys_appbuttons s set s.actcode='importexcel' where s.actcode='import';
+update SYS_INTERFACE set REQTYPE='IMPORTEXCEL' WHERE REQTYPE='IMPORT';
+update SYS_INTERFACE set REQTYPE='EXPORTEXCEL' WHERE REQTYPE='EXPORT';
 
 ## 升级日志
 ### 2018-06-15 [3.2.0版本发布说明](https://github.com/panlihai/fcserver/wiki/v3.2.0-upgrade)
